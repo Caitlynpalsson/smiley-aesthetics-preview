@@ -7,7 +7,7 @@
   <title>Claim Your New Website | Smiley Aesthetics x Edit Haus</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #F8F6F1;
@@ -112,6 +112,20 @@
       .care { padding: 20px 18px; }
     }
   
+
+    /* brand restyle v2 */
+    :root { --bg:#FFFFFF; --paper:#F7FBFB; --soft:#F3FAFB; --ink:#111111; --muted:#4D4D4D; --line:#E3EEEF; --brand:#2B9AA8; --accent:#2B9AA8; --strip-bg:#3CAFBF; --strip-ink:#FFFFFF; --strip-muted:#EAF8FA; --accent-on-dark:#D8F3F6; --r:16px; }
+    body { background:#FFFFFF; color:#333333; font-family:'Montserrat', Helvetica, Arial, sans-serif; }
+    h1,h2,h3 { font-family:'Montserrat', Helvetica, Arial, sans-serif; font-weight:600; letter-spacing:-.02em; }
+    .top-nav { background:#FFFFFF; border-bottom:1px solid #111111; }
+    .top-nav .brand { font-family:'Montserrat', Helvetica, Arial, sans-serif; font-weight:600; }
+    .btn { border-radius:999px; }
+    .price .btn.eh-book { background:#FFFFFF; color:#1F7C89; }
+    .price b { font-family:'Montserrat', Helvetica, Arial, sans-serif; font-weight:600; }
+
+    .claim-logo { display:block; height:64px; width:auto; margin:0 auto 22px; }
+    .claim-logo.on-dark { background:#333333; padding:10px 16px; height:70px; box-sizing:content-box; }
+    @media (max-width: 767px) { .claim-logo { height:52px; margin-bottom:18px; } .claim-logo.on-dark { height:54px; } }
   </style>
 </head>
 <body>
@@ -122,6 +136,7 @@
 
   <main class="claim-wrap">
     <section class="claim-hero">
+      <img class="claim-logo" src="../assets/logo.svg" alt="Smiley Aesthetics" />
       <div class="eyebrow">CUSTOM WEBSITE FOR SMILEY AESTHETICS</div>
       <h1>Make this website yours.</h1>
       <p>We designed this custom homepage concept specifically for Smiley Aesthetics in Nashville, Tennessee. Ready to customize, connect your booking system, and launch on your domain.</p>

@@ -7,7 +7,7 @@
   <title>Smiley Aesthetics | Homepage Concept by Edit Haus</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #F8F6F1;
@@ -404,7 +404,78 @@
       .hero h1 { font-size: 32px; }
     }
   
-  </style>
+
+    /* brand restyle v2: Smiley Aesthetics (white, teal #3CAFBF, bold sans headlines, teal pill buttons, SMILEY logo) */
+    :root {
+      --bg: #FFFFFF;
+      --paper: #FFFFFF;
+      --soft: #F3FAFB;
+      --ink: #111111;
+      --muted: #4D4D4D;
+      --line: #E3EEEF;
+      --brand: #3CAFBF;
+      --accent: #2B9AA8;
+      --strip-bg: #3CAFBF;
+      --strip-ink: #FFFFFF;
+      --strip-muted: #E4F6F8;
+      --accent-on-dark: #D8F3F6;
+      --r: 16px;
+    }
+    body { background: #FFFFFF; color: #333333; font-family: 'Montserrat', Helvetica, Arial, sans-serif; }
+    h1, h2, h3, .serif { font-family: 'Montserrat', Helvetica, Arial, sans-serif; font-weight: 600; letter-spacing: -0.02em; }
+    .preview-bar { background: #F4F6F6; color: #333333; border-bottom: 1px solid #E3EEEF; }
+    .preview-bar span { color: #555555; }
+    .preview-bar a { color: #23818E; border-bottom-color: rgba(35,129,142,0.4); }
+    header.site-nav { background: rgba(255,255,255,0.96); border-bottom: 1px solid #111111; }
+    .nav-inner { height: 78px; }
+    .brand-mark { display: inline-flex; align-items: center; flex: 0 0 auto; }
+    .brand-mark img { display: block; height: 50px; width: auto; }
+    .nav-links { color: #111111; font-size: 13.5px; font-weight: 600; }
+    .nav-links a:hover { color: #3CAFBF; }
+    .btn { border-radius: 999px; font-weight: 500; }
+    .btn-primary { background: #3CAFBF; color: #FFFFFF; }
+    .btn-primary:hover { background: #2B9AA8; color: #FFFFFF; }
+    .btn-outline { background: #FFFFFF; border-color: #3CAFBF; color: #111111; }
+    .btn-outline:hover { border-color: #2B9AA8; color: #2B9AA8; }
+    .hero { padding: 60px 0 48px; background: #FFFFFF; }
+    .hero h1 { font-weight: 600; letter-spacing: -0.025em; color: #000000; }
+    .hero h1 .hl { color: #3CAFBF; }
+    .eyebrow { color: #2B9AA8; letter-spacing: 0.2em; }
+    .hero-media { background: #F3FAFB; border-color: #DCEDEF; border-radius: 20px; }
+    .hero-frame { border-radius: 14px; }
+    .team-strip { background: #F7FBFB; border-color: #E3EEEF; }
+    .bubble-ring { background: #FFFFFF; border-color: #3CAFBF; }
+    .stats-band { background: #3CAFBF; color: #FFFFFF; }
+    .stat-num { color: #FFFFFF; font-family: 'Montserrat', Helvetica, Arial, sans-serif; font-weight: 600; }
+    .stat-label { color: #EAF8FA; }
+    .svc-card { background: #FFFFFF; border-radius: 16px; }
+    .svc-card:hover { border-color: #3CAFBF; }
+    .svc-num { color: #3CAFBF; }
+    .why-wrap { background: #F3FAFB; border-color: #E3EEEF; }
+    .why-list li { background: #FFFFFF; border-color: #DCEDEF; border-radius: 12px; }
+    .why-list li::before { border-color: #3CAFBF; }
+    .loc-card { border-radius: 16px; background: #F7FBFB; }
+    .loc-tag { color: #2B9AA8; }
+    .cta-box { background: #3CAFBF; border-radius: 22px; }
+    .cta-box h2 { color: #FFFFFF; }
+    .cta-box p { color: #EAF8FA; }
+    .cta-box .btn-light { background: #FFFFFF; color: #1F7C89; }
+    .cta-box .btn-light:hover { background: #EAF8FA; }
+    .cta-box .btn-ghost { border-color: rgba(255,255,255,0.7); color: #FFFFFF; }
+    footer { background: #FFFFFF; border-top: 1px solid #E3EEEF; }
+    @media (max-width: 767px) {
+      .nav-inner { height: auto; }
+      .brand-mark img { height: 40px; }
+      header.site-nav .nav-inner { padding: 9px 0; min-height: 58px; }
+    }
+  
+        /* v2 mobile fix: keep stats band inside the viewport */
+        @media (max-width: 767px) {
+          .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+          .stat-item { min-width: 0; }
+          .stat-num { overflow-wrap: normal; font-size: 28px; hyphens: none; }
+        }
+</style>
 </head>
 <body>
   <div class="preview-bar">
@@ -414,7 +485,7 @@
 
   <header class="site-nav">
     <div class="container nav-inner">
-      <a href="#" class="brand-mark">Smiley Aesthetics</a>
+      <a href="#" class="brand-mark"><img src="assets/logo.svg" alt="Smiley Aesthetics" width="214" height="79" /></a>
       <nav class="nav-links">
         <a href="#team">Our Team</a>
         <a href="#treatments">Treatments</a>
@@ -430,7 +501,7 @@
       <div class="container hero-grid">
         <div>
           <div class="eyebrow">NASHVILLE, TENNESSEE &middot; LOCATIONS ACROSS TENNESSEE, KENTUCKY &amp; GEORGIA</div>
-          <h1>Own your beauty from the inside out.</h1>
+          <h1>Own your <span class="hl">beauty</span> from the inside out.</h1>
           <p class="hero-sub">Founded by Mary Smiley Ford, MSN, one of 500 faculty injectable trainers for Allergan Medical Institute, and co-founder Carla Pierson, DNP, MBA, RN, Smiley Aesthetics offers injectables, weight loss and wellness at locations across Tennessee, Kentucky and Georgia.</p>
           <div class="hero-actions">
             <a href="mailto:admin@smileyaesthetics.com?subject=Consultation%20Request%20-%20Smiley%20Aesthetics" class="btn btn-primary">Book a Consultation</a>
